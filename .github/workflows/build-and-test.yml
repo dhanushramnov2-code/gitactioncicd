@@ -10,6 +10,8 @@ jobs:
     steps:
       - name: checkout
         uses: actions/checkout@v7
+      - name: file checking
+        run: ls  
       - name: build panum
         run: mvn clean install -DskipTests=true
       - name:
