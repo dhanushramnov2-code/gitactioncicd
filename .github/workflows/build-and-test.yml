@@ -17,11 +17,11 @@ jobs:
       - name:
         run: mvn test
       - name: docker build
-        run: docker build -t dhanush2711/gitaction:gha
+        run: docker build -t dhanush2711/gitaction:gha .
       - name: docker login
         uses: docker/login-action@v4
         with:
           username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
       - name: docker push
-        run: docker push dhanush2711/gitaction:gha
+        run: docker push dhanush2711/gitaction:gha 
